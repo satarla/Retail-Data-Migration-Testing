@@ -1,0 +1,5 @@
+customer_id,customer_name,city,email,created_date
+1,Arun,Bangalore,arun@gmail.com,2026-01-01
+2,Ravi,Chennai,ravi@gmail.com,2026-01-02
+3,Priya,Hyderabad,priya@gmail.com,2026-01-03
+4,Kiran,Mumbai,kiran@gmail.com,2026-01-04

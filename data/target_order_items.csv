@@ -1,0 +1,6 @@
+item_id,order_id,product_id,quantity,unit_price,_rescued_data
+1,1001,101,1,50000,null
+2,1001,102,2,20000,null
+3,1002,103,2,5000,null
+4,1003,102,1,20000,null
+5,1004,101,1,50000,null
